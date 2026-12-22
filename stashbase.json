@@ -1,12 +1,12 @@
 {
-    "version": "0.31.0",
+    "version": "0.32.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/stashbase/cli/releases/download/v0.31.0/stashbase-0.31.0-x86_64-pc-windows-msvc.zip",
+            "url": "https://github.com/stashbase/cli/releases/download/v0.32.0/stashbase-0.32.0-x86_64-pc-windows-msvc.zip",
             "bin": [
                 "stashbase.exe"
             ],
-            "hash": "ca405a6593f3f2e880a677fe1f48344a63c05478638364c562867078dd376fab"
+            "hash": "7f20ad67b51d1ce617ea6eaac34cc872c932f1e90b64e284a2e62236a2bbb865"
         }
     },
     "homepage": "https://stashbase.dev",
